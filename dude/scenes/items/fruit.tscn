@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bqrpjqgexypg3"]
+
+[ext_resource type="Texture2D" uid="uid://gnpj8v1qvhci" path="res://assets/items/cherries.png" id="1_08g88"]
+[ext_resource type="Script" uid="uid://bk7f4mnbauxr2" path="res://scenes/items/fruit.gd" id="1_elcm0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qo4s1"]
+size = Vector2(41, 32)
+
+[node name="Fruit" type="Area2D" unique_id=1646794331]
+script = ExtResource("1_elcm0")
+
+[node name="Cherries" type="Sprite2D" parent="." unique_id=56338063]
+texture = ExtResource("1_08g88")
+hframes = 17
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=224528097]
+position = Vector2(-0.5, 0)
+shape = SubResource("RectangleShape2D_qo4s1")
